@@ -1,4 +1,4 @@
-7# 👋 Olá, eu sou Rairson Fernandes
+# 👋 Olá, eu sou Rairson Fernandes
 
 **Software Developer | Full-Stack**  
 C# • ASP.NET Core • React • REST APIs
@@ -34,4 +34,5 @@ Sou desenvolvedor full-stack com foco em construir aplicações web e APIs REST 
 ## 📫 Contato
 
 - GitHub: [@rairsonfernandes](https://github.com/rairsonfernandes)
-
+- LinkedIn: *()*
+- E-mail: *()*
