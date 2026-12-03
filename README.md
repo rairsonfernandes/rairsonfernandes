@@ -18,32 +18,31 @@ Desenvolvedor Full-Stack Júnior apaixonado por tecnologia e desenvolvimento de 
 
 ### Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,flask,php,react,ts,js,html,css,postgres,mysql,git,github,docker&theme=dark" alt="Tech Stack Icons" />
-
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,flask,php,react,ts,js,html,css,postgres,mysql,git,github,docker&theme=dark" alt="Tech Stack Icons" />
+</p>
 
 ---
 
 ### Contato
 
-<div align="center">
-
-<a href="https://linkedin.com/in/rairsonfernandes" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:rairsonfernandes@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
+<p align="left">
+  <a href="https://linkedin.com/in/TEU_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
+## Contribution Arcade
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man GitHub Contribution Game" src="https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph.svg" width="100%" />
   </picture>
+</p>
