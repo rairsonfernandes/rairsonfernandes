@@ -3,7 +3,7 @@
 # 👋 Olá, eu sou Rairson Fernandes
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+Júnior;C%23+%26+.NET+Core+%7C+React;Construindo+APIs+e+Aplicações+Web" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+J%C3%BAnior;C%23+%26+.NET+Core+%7C+React;Construindo+APIs+e+Aplica%C3%A7%C3%B5es+Web" alt="Typing SVG" />
 </a>
 
 </div>
