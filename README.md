@@ -41,8 +41,8 @@ Desenvolvedor Full-Stack Júnior apaixonado por tecnologia e desenvolvimento de 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man GitHub Contribution Game" src="https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rairsonfernandes/rairsonfernandes/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rairsonfernandes/rairsonfernandes/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man GitHub Contribution Game" src="https://raw.githubusercontent.com/rairsonfernandes/rairsonfernandes/output/pacman-contribution-graph.svg" width="100%" />
   </picture>
 </p>
