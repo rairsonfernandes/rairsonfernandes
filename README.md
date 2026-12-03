@@ -24,6 +24,30 @@ Desenvolvedor Full-Stack Júnior apaixonado por tecnologia e desenvolvimento de 
 
 ---
 
+
+### 🚀 Projetos em Destaque
+
+<p align="left">
+
+- **AMS360**  
+  Dashboard de monitoramento climático em tempo real com React e API REST — visualização de dados, alertas e histórico.
+
+- **dast-tool**  
+  Plataforma de DAST (Dynamic Application Security Testing) para detectar vulnerabilidades em aplicações web. React + Flask + PostgreSQL.
+
+- **cardoxis**  
+  Sistema de gestão inteligente de frotas: controle de veículos, manutenções e relatórios. PHP + MySQL.
+
+- **portfolio**  
+  Portfólio pessoal multilíngue com projetos, habilidades, certificações e formulário de contato. React.
+
+</p>
+
+
+
+
+
+
 ### Contato
 
 <p align="left">
