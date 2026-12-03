@@ -3,7 +3,7 @@
 # 👋 Olá, eu sou Rairson Fernandes
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;Building+Scalable+Architectures;Crafting+Modern+Web+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+Júnior;C%23+%26+.NET+Core+%7C+React;Construindo+APIs+e+Aplicações+Web" alt="Typing SVG" />
 </a>
 
 </div>
@@ -12,7 +12,7 @@
 
 ### Sobre mim
 
-Desenvolvedor full-stack focado na construção de aplicações web escaláveis, arquiteturas de APIs robustas e interfaces de alta performance. Busco sempre unir engenharia de software limpa, padrões modernos de mercado e código de fácil manutenção.
+Desenvolvedor Full-Stack Júnior apaixonado por tecnologia e desenvolvimento de software. Tenho foco na construção de aplicações web e APIs REST utilizando **C# / .NET** no back-end e **React / TypeScript** no front-end. Busco sempre escrever código limpo, bem documentado e seguir boas práticas de programação, evoluindo continuamente a cada novo projeto.
 
 ---
 
@@ -43,8 +43,8 @@ Desenvolvedor full-stack focado na construção de aplicações web escaláveis,
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=orange&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg?palette=github&color_snake=orange">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg?palette=github&color_snake=orange">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
