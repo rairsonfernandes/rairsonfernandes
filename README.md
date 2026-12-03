@@ -47,13 +47,3 @@ Desenvolvedor Full-Stack Júnior apaixonado por tecnologia e desenvolvimento de 
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
   </picture>
-
-
-
-
-
-  ## 🎮 Contribution Arcade
-
-\<p align="center">   \<img     src="[https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/TEU_USERNAME/TEU_USERNAME/output/pacman-contribution-graph.svg)"     alt="Pac-Man GitHub Contribution Game"     width="100%"   /> \</p>
-
-</div>
